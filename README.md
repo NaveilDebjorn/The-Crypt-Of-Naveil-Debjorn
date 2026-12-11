@@ -1,13 +1,26 @@
 # The Crypt of Naviel Debjorn
 
-A free public library for original fantasy, adventure, science-fiction, and horror books, with a Music Vault planned for the soundtracks.
+A free public library for original fantasy, adventure, science-fiction, and horror books, with a Music Vault for original soundtracks.
 
-## Structure
-- index.html: the public library homepage
-- books/: downloadable PDF manuscripts
-- music/: downloadable and playable soundtrack files
+## Repository structure
+- `index.html`: the public library homepage, including the Music Vault audio players
+- `books/`: downloadable PDF books
+- `music/`: playable MP3 soundtracks
 
-## Publishing
-The site is designed for GitHub Pages. Enable Pages in the repository settings and select the main branch with the root folder after the content has been uploaded.
+## Library collection
+The homepage lists five books:
+- The Great War of 3697
+- Enchanted Forest
+- Never and Ever
+- Submerged Preception
+- The Shadow Man
 
-The homepage lists five works. PDF and music files will be added in the matching folders as the source files are uploaded.
+The Music Vault lists three soundtracks:
+- Dragons Rush In
+- Enchanted Forest
+- Neverwood Throne
+
+## Publishing with GitHub Pages
+In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. The public site will become available after GitHub finishes deploying it.
+
+The PDF and MP3 files must be uploaded into their matching folders for the download links and audio players to work.
